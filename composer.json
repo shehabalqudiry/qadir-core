@@ -1,0 +1,37 @@
+{
+    "name": "qadir/core",
+    "description": "Qadir Core Framework",
+    "type": "library",
+    "license": "MIT",
+
+    "autoload": {
+        "psr-4": {
+            "Qadir\\Core\\": "src/"
+        }
+    },
+
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Qadir\\Core\\Providers\\QadirCoreServiceProvider"
+            ]
+        }
+    },
+
+    "require": {
+        "php": "^8.3",
+        "illuminate/support": "*",
+        "illuminate/console": "*",
+        "illuminate/filesystem": "*"
+    },
+
+    "autoload-dev": {
+        "psr-4": {
+            "Qadir\\Core\\Tests\\": "tests/"
+        }
+    },
+
+    "minimum-stability": "dev",
+
+    "prefer-stable": true
+}
